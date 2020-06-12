@@ -1,1 +1,1 @@
-Welcome to the viperserver wiki!
+For installation instructions, please consult: [Downloading Viper](http://viper.ethz.ch/downloads)
