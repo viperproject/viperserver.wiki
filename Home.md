@@ -1,1 +1,2 @@
-For installation instructions, please consult: [Downloading Viper](http://viper.ethz.ch/downloads)
+For installation instructions, please consult: [Downloading Viper](http://viper.ethz.ch/downloads).
+Some high-level Viper IDE documentation can be found [[here|Viper-IDE-Documentation]]. However, more detailed documentation is located in the [[Viper-IDE's Wiki|https://github.com/viperproject/viper-ide/wiki]].
